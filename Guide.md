@@ -49,12 +49,26 @@
 <P><IMG SRC="https://mikegratsas.drivehq.com/guide/AssemblyForm.jpg"></P>
 <P>Moreover as aforesaid you can extract and save selected resources to some folder pressing the <B>Extract to folder</B> button above the resource list.</P>
 <H2>Import from archives</H2>
-<P>Archives make it easy to group files and make transporting and copying these files faster. Archives are frequently used to store compressed files distributed by application installers for deployment purpose to reduce total package size. Archive files can be intended for backup purpose also. Compression methods and compression ratio used can vary depending from the archive type. Some archives can be encrypted using specified password. Java archive files and document files used by the latest <I>Office</I> applications have the structure of Zip archives. <B>Sharp IMG Viewer 2008</B> enables you to explore and decode files from the most important Zip, GZip, BZip2, Tar, Z, PPMd, 7z, LZMA, Microsoft Cabinet and WIM format archives, self-extracting Zip, 7z, Microsoft Cabinet archives as well as ISO, FAT, NTFS disk image files by choosing <B>File-&gt;Import-&gt;From Archive...</B> menu item. Therefore, as mentioned above, the executable files can be interpreted in three ways: as executable, as .NET assembly or as self-extracting archives.</P>
+<P>Archives make it easy to group files and make transporting and copying these files faster. Archives are frequently used to store compressed files distributed by application installers for deployment purpose to reduce total package size. Archive files can be intended for backup purpose also. Compression methods and compression ratio used can vary depending from the archive type. Some archives can be encrypted using specified password. Java archive files and document files used by the latest <I>Office</I> applications have the structure of Zip archives. <B>Sharp IMG Viewer 2008</B> enables you to explore and decode files from the most important Zip, GZip, BZip2, Tar, Z, PPMd, 7z, LZMA, XZ, RAR, XAR, CPIO, Zstandard, Brotli, Snappy, LZ4, LZ5, Lizard, LZH, LZO, UNIX dump, Microsoft Cabinet, Encrypted APPX and WIM format archives, self-extracting Zip, 7z, Microsoft Cabinet archives as well as ISO, FAT, NTFS, SquashFS, Btrfs, XFS disk image files by choosing <B>File-&gt;Import-&gt;From Archive...</B> menu item. Therefore, as mentioned above, the executable files can be interpreted in three ways: as executable, as .NET assembly or as self-extracting archives.</P>
 <P><IMG SRC="https://mikegratsas.drivehq.com/guide/ArchiveImage.jpg"></P>
 <P>You can preview both image files and text, XML, HTML, RTF, document, binary files depending from the file extension.</P>
 <P><IMG SRC="https://mikegratsas.drivehq.com/guide/ArchiveText.jpg"></P>
 <P>Besides you can explore any archive and .NET resource files contained in the archive. You may display compressed, uncompressed size, modification time and compression method changing list view mode to details. Opening Microsoft WIM files introduced in Windows Vista you can see the XML data from the embedded manifest describing the file and the contained images.</P>
 <P><IMG SRC="https://mikegratsas.drivehq.com/guide/ArchiveWim.jpg"></P>
+<H2>Import from RPM package files</H2>
+<P>The RPM Package Manager (RPM) is a package management system that runs on Red Hat Enterprise Linux, CentOS, Fedora and many other Linux distributions. RPM makes it easier for you to distribute, manage, and update software that you create for Red Hat Enterprise Linux, CentOS, and Fedora.</P>
+<P>An RPM package can contain an arbitrary set of files. Most RPM files are binary RPMs (or BRPMs) containing the compiled version of some software. There are also source RPMs (or SRPMs) containing the source code used to build a binary package.</P>
+<P>RPM files have the following basic format of four sections:</P>
+<UL>
+<LI>The lead or file identifier</LI>
+<LI>The signature, which can be used to ensure integrity and/or authenticity</LI>
+<LI>The header, which contains metadata including package name, version, architecture, file list, etc.</LI>
+<LI>Archive of the payload, the files to install, which usually is in CPIO format</LI>
+</UL>
+<P>You can open RPM package files by choosing <B>File-&gt;Import-&gt;From Package File...</B> menu item.</P>
+<P><IMG SRC="https://mikegratsas.drivehq.com/guide/RpmPackage.jpg"></P>
+<P>To view the signature or header entry tag identifiers and the data select and double-click  corresponding sections. You can explore the compressed payload archive also.</P>
+<P><IMG SRC="https://mikegratsas.drivehq.com/guide/RpmHeader.jpg"></P>
 <H2>Import from compound files and compiled HTML help files</H2>
 <P>Compound document files (*.doc, *.xls, *.ppt ect.) were used by <I>Microsoft Office</I> applications such as Word, Excel, PowerPoint prior to version 2007, but these files are still frequently used so far. Moreover Microsoft Installer packages use the same compound file format. Compound document file consists of storages and streams to implement embedding and linking as explained in <I>OLE</I> documentation. Compiled HTML help files (*.chm) have different structure, but the content can be accessed using the same <I>IStorage</I> and <I>IStream</I> COM-interfaces. You can open either compound document files or compiled HTML help files by choosing <B>File-&gt;Import-&gt;From Compound File...</B> menu item.</P>
 <P><IMG SRC="https://mikegratsas.drivehq.com/guide/CompoundDoc.jpg"></P>
